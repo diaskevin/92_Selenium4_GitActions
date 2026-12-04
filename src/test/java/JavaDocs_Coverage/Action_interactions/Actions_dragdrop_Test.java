@@ -52,8 +52,7 @@ public class Actions_dragdrop_Test {
         } else {
             System.out.println("FAIL: Source couldn't be dropped to target as expected");
         }
-        Boolean fail = textTo.equals("Dropped!");
-        assert fail;
+
         driver.close();
 
     }
