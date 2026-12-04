@@ -7,6 +7,7 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
+import testsupport.ChromeOptionsFactory;
 
 public class Frames_Test {
     WebDriver driver;
@@ -17,8 +18,7 @@ public class Frames_Test {
 // While this example helps illustrate the point of frame switching, it's not very practical.
     @Test
     public void nestedFrames_test() throws Exception {
-        System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");
-        ChromeOptions chromeOptions = new ChromeOptions();
+        ChromeOptions chromeOptions = ChromeOptionsFactory.create();
         chromeOptions.addArguments("--remote-allow-origins=*");
         driver = new ChromeDriver(chromeOptions);
         driver.get("http://the-internet.herokuapp.com/nested_frames");

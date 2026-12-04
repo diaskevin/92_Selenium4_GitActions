@@ -6,6 +6,7 @@ import org.junit.jupiter.api.Test;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
+import testsupport.ChromeOptionsFactory;
 
 //Kev's way
 
@@ -23,7 +24,7 @@ public class RemoteAllowOrigins_Test {
         // In modern Selenium versions this is rarely needed.
 
         //System.setProperty("webdriver.chrome.driver",  "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");
-        ChromeOptions chromeOptions = new ChromeOptions();
+        ChromeOptions chromeOptions = ChromeOptionsFactory.create();
         chromeOptions.addArguments("--remote-allow-origins=*");
         this.driver = new ChromeDriver(chromeOptions);
     }

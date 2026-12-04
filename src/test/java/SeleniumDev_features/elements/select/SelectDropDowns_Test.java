@@ -7,6 +7,7 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+import testsupport.ChromeOptionsFactory;
 import org.openqa.selenium.support.ui.Select;
 
 public class SelectDropDowns_Test {
@@ -15,7 +16,7 @@ public class SelectDropDowns_Test {
     @BeforeEach
     public void checkDesireCap() {
         //System.setProperty("webdriver.chrome.driver",  "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");
-        driver = new ChromeDriver();
+        driver = new ChromeDriver(ChromeOptionsFactory.create());
     }
 
     @Test

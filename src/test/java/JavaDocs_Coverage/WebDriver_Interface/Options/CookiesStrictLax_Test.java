@@ -5,6 +5,7 @@ import org.junit.jupiter.api.Test;
 import org.openqa.selenium.Cookie;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import testsupport.ChromeOptionsFactory;
 
 import java.util.Set;
 
@@ -15,7 +16,7 @@ public class CookiesStrictLax_Test {
     @BeforeEach
     public void setup() {
         //System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");
-        driver = new ChromeDriver();
+        driver = new ChromeDriver(ChromeOptionsFactory.create());
     }
 
     @Test

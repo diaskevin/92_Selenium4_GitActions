@@ -10,6 +10,7 @@ import org.openqa.selenium.Capabilities;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
+import testsupport.ChromeOptionsFactory;
 
 public class GetVersion_Test {
     WebDriver driver;
@@ -17,7 +18,7 @@ public class GetVersion_Test {
     @BeforeEach
     public void setUp() throws Exception {
         //System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");
-        ChromeOptions chromeOptions = new ChromeOptions();
+        ChromeOptions chromeOptions = ChromeOptionsFactory.create();
         driver = new ChromeDriver(chromeOptions);
         Capabilities caps = ((ChromeDriver) driver).getCapabilities();
         String version = caps.getBrowserVersion();

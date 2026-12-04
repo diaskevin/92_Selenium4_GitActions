@@ -6,6 +6,7 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
+import testsupport.ChromeOptionsFactory;
 import org.openqa.selenium.support.Color;
 
 public class
@@ -27,7 +28,7 @@ Colour_notRunable_Test {
 
     @BeforeEach
     public void checkDesireCap() {
-        ChromeOptions options = new ChromeOptions();
+        ChromeOptions options = ChromeOptionsFactory.create();
         options.setCapability("webSocketUrl", true);
         //System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");
         driver = new ChromeDriver(options);

@@ -7,6 +7,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.chrome.ChromeOptions;
+import testsupport.ChromeOptionsFactory;
 
 import java.time.Duration;
 
@@ -14,14 +15,7 @@ public class Actions_dragdrop_Test {
     WebDriver driver;
 
  private ChromeOptions getChromeOptions() {
-        ChromeOptions options = new ChromeOptions();
-        if ("true".equalsIgnoreCase(System.getenv("CI")) || "true".equalsIgnoreCase(System.getProperty("headless"))) {
-            options.addArguments("--headless=new");
-            options.addArguments("--no-sandbox");
-            options.addArguments("--disable-dev-shm-usage");
-            options.addArguments("--window-size=1920,1080");
-        }
-        return options;
+        return ChromeOptionsFactory.create();
     }
     
 
@@ -63,4 +57,3 @@ public class Actions_dragdrop_Test {
 
     }
 }
-

@@ -6,19 +6,13 @@ import org.openqa.selenium.PageLoadStrategy;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
+import testsupport.ChromeOptionsFactory;
 
 public class NORMAL_Test {
     WebDriver driver;
     private ChromeOptions getChromeOptions() {
-        ChromeOptions options = new ChromeOptions();
+        ChromeOptions options = ChromeOptionsFactory.create();
         options.setPageLoadStrategy(PageLoadStrategy.NORMAL);
-
-        if ("true".equalsIgnoreCase(System.getenv("CI")) || "true".equalsIgnoreCase(System.getProperty("headless"))) {
-            options.addArguments("--headless=new");
-            options.addArguments("--no-sandbox");
-            options.addArguments("--disable-dev-shm-usage");
-            options.addArguments("--window-size=1920,1080");
-        }
         return options;
     }
 

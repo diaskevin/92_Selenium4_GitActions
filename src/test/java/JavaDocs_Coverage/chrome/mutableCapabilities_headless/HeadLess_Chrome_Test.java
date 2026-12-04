@@ -5,6 +5,7 @@ import org.junit.jupiter.api.Test;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
+import testsupport.ChromeOptionsFactory;
 
 public class HeadLess_Chrome_Test {
     WebDriver driver;
@@ -12,7 +13,7 @@ public class HeadLess_Chrome_Test {
     @Test
     public void HeadlessChrome_Test() {
         //System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");
-        ChromeOptions options = new ChromeOptions();
+        ChromeOptions options = ChromeOptionsFactory.create();
         options.addArguments("--headless=new");
         driver = new ChromeDriver(options);
 

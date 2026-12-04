@@ -6,6 +6,7 @@ import org.junit.jupiter.api.Test;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
+import testsupport.ChromeOptionsFactory;
 
 public class SetupReturnDriver_Test {
     WebDriver driver;
@@ -17,7 +18,7 @@ public class SetupReturnDriver_Test {
     }
 
     public WebDriver getChromeDriver() {
-        ChromeOptions chromeOptions = new ChromeOptions();
+        ChromeOptions chromeOptions = ChromeOptionsFactory.create();
         //chromeOptions.addArguments("--start-maximized");
         chromeOptions.addArguments("--remote-allow-origins=*");
         driver = new ChromeDriver(chromeOptions);

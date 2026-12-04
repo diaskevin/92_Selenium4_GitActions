@@ -42,3 +42,7 @@ Test URL used:
 README.md
     RESULT:
         Runtime Durations
+
+#### Browser Configuration
+Chrome tests run in headless mode when `CI=true` (as in GitHub Actions) or when started with `-Dheadless=true`.
+Otherwise, Chrome runs locally with its normal browser window. Selenium Manager locates the browser driver.

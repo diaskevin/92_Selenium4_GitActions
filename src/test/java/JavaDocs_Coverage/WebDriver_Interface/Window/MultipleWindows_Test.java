@@ -8,6 +8,7 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
+import testsupport.ChromeOptionsFactory;
 
 public class MultipleWindows_Test {
     WebDriver driver;
@@ -23,8 +24,7 @@ public class MultipleWindows_Test {
 
     @Test
     public void browser_chrome_test() {
-        System.setProperty("webdriver.chrome.driver", "C:\\qa\\projectShare\\resource\\chromedriver\\chromedriver.exe");
-        ChromeOptions chromeOptions = new ChromeOptions();
+        ChromeOptions chromeOptions = ChromeOptionsFactory.create();
         chromeOptions.addArguments("--remote-allow-origins=*");
         driver = new ChromeDriver(chromeOptions);
         //driver.get("https://www.facebook.com");
