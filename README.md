@@ -1,48 +1,48 @@
-# Chapter02 Selenium JavaDocs
+# Chapter 92: Remote Selenium 4 Smoke Tests with GitHub Actions
 
-Selenium 4 Minimum Coverage Project
+This project demonstrates how to run Selenium 4 smoke tests for Chapter 2 using GitHub Actions, Maven, and Java 17 on a Windows runner
 
-Project Objective:
-    The objective of this project is to establish a baseline automated test suite that provides minimum functional coverage of core Selenium 4 capabilities
+Project Objective
+The objective is to establish a remote CI test runner that executes the Chapter 2 Selenium 4 smoke suite in a Windows environment
 
-Scope:
-    Validated against the latest stable Selenium 4 release.
-    Executed against the Selenium project website: https://selenium.dev.
-        Verifies a representative set of Selenium 4 features and interfaces.
-        Confirms successful runtime execution using the latest Selenium 4 package versions.
-        Executes locally and within GitHub Actions using headless browser configurations.
-        Provides a foundation for subsequent chapters and advanced implementation examples.
-        Demonstrates cross-browser and cross-platform execution to validate framework portability.
-            Supported Browsers:
-                                    Google Chrome
-                                    Microsoft Edge
-                                    Mozilla Firefox
-                                    Apple Safari
-            Supported Operating Systems:
-                                    Windows
-                                    Linux
-Success Criteria:
-            Tests execute successfully using the latest Selenium 4 dependencies
-            Tests run unattended within GitHub Actions CI/CD pipelines
-            Browser compatibility is demonstrated across Chrome, Edge, Firefox and Safari
-            Platform compatibility is demonstrated across Windows and Linux environments
-            Framework architecture supports extension for additional Selenium 4 feature coverage in later chapters
+Scope
+Provide a reusable baseline framework for future test automation chapters
+Demonstrate cross-browser test execution on Windows.
+Validate the latest stable Selenium 4 release.
+    Verify core Selenium 4 features and interfaces.
+    Execute smoke tests using a GitHub Actions YAML workflow.
+Run tests on:
+    A remote Windows virtual machine
+    Java 17
+    Maven with Selenium 4 dependencies
+    Headless browser configurations
+Run the tests against https://selenium.dev.
 
-## Convention
-    POM uses generic version for selenium-java i.e. <version>4.0.0+</version>
-        System.setProperty not used (Selenium 4.23.1, includes Selenium Manager for automatic driver management)
+Validation Criteria
+    The workflow executes successfully on GitHub Actions.
+    Tests run unattended using Maven and Java 17.
+    Selenium Manager locates the required browser drivers.
+    Chrome, Edge, and Firefox tests run in headless mode.
+    Test results are generated and available through the GitHub Actions workflow.
 
-### Configuration
-Test URL used: 
+## CONVENTION
+   Java Maven project  
+   POM uses generic version for selenium-java i.e. <version>4.0.0+</version>
+   System.setProperty not used (Selenium 4.23.1, includes Selenium Manager for automatic driver management)
+
+### CONFIGURATION
+YAML:
+    Java17 
+    Maven
+    Test URL used: 
         https://selenium.dev
         http://www.example.com
         http://the-internet.herokuapp.com/hovers
-
+    Browser Configuration:
+        Chrome tests run in headless mode when `CI=true` (as in GitHub Actions) or when started with `-Dheadless=true`
+        Otherwise, Chrome runs locally with its normal browser window. Selenium Manager locates the browser driver.
+        
 #### See Project Files
 README.md
     RESULT:
         Runtime Durations
-
-#### Browser Configuration
-Chrome tests run in headless mode when `CI=true` (as in GitHub Actions) or when started with `-Dheadless=true`.
-Otherwise, Chrome runs locally with its normal browser window. Selenium Manager locates the browser driver.
