@@ -6,7 +6,7 @@ Project Objective
 The objective is to establish a remote CI test runner that executes a basic Ch02 Selenium smoke regression (Java 17 Maven project) on a remote Windows VM
 
 Scope
-Provide a reusable baseline test framework that demonstrate cross-browser test execution on a remote Windows VM
+Provide a reusable baseline test framework that demonstrate Selenium features and interface including cross-browser test execution running headless on a remote Windows VM
 Validate the latest stable Selenium 4 release.
     Verify core Selenium 4 features and interfaces.
     Execute smoke tests using a GitHub Actions YAML workflow.
