@@ -1,9 +1,9 @@
 # Chapter 92: Remote Selenium 4 Smoke Tests with GitHub Actions
 
-This project demonstrates how to run Selenium 4 smoke tests for Chapter 2 using GitHub Actions, Maven, and Java 17 on a Windows runner.
+This project demonstrates how to run Selenium 4 smoke tests for Chapter 2 using GitHub Actions (Java 17 Maven project on a Windows runner)
 
 Project Objective
-The objective is to establish a remote CI test runner that executes a basic regression of Selenium 4 (Ch02 smoke) on a remote Windows VM.
+The objective is to establish a remote CI test runner that executes a basic regression of Selenium 4 (Ch02 smoke) on a remote Windows VM
 
 Scope
 Provide a reusable baseline test framework that demonstrate cross-browser test execution on a remote Windows VM
