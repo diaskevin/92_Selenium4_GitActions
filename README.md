@@ -39,7 +39,7 @@ Browser Configuration:
     Otherwise, Chrome runs locally with its normal browser window. Selenium Manager locates the browser driver.
 YAML: Java CI with Maven
 permissions: write
-on: push& pull branches [ "main" ]
+on: push & pull on main branch
 runs-on: ubuntu-latest
 steps: Set up JDK 17
        run: mvn clean test
